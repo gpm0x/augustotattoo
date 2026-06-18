@@ -4,7 +4,7 @@
     /* ─── PRELOADER ──────────────────────────────────────── */
     const preloader      = document.getElementById('preloader');
     const preloaderTitle = document.getElementById('preloader-title');
-    'INK SHADOW'.split('').forEach((char, i) => {
+    'AUGUSTO TATTOO'.split('').forEach((char, i) => {
         const span = document.createElement('span');
         span.textContent = char === ' ' ? ' ' : char;
         span.style.animationDelay = (i * 0.07 + 0.2) + 's';
