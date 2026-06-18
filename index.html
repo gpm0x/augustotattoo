@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="INK Shadow Studio — Estúdio de tatuagem premium. Blackwork, Realismo, Fine Line, Dotwork e mais. Agende sua sessão.">
+  <title>INK Shadow Studio — Arte na Pele</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    /* ============================================================
+   RESET & BASE
+   ============================================================ */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+
+<body class="preloading">
+
+  <!-- Skip to content -->
+  <a href="#hero" class="skip-link">Ir para o conteúdo</a>
+
+  <!-- ================================================================
+     PRELOADER
+     ================================================================ -->
+  <div id="preloader" role="status" aria-label="Carregando INK Shadow Studio">
+    <div class="preloader-title" id="preloader-title" aria-hidden="true"></div>
+    <div class="preloader-line-wrap" id="preloader-line"></div>
+  </div>
+
+  <!-- ================================================================
+     NAVBAR
+     ================================================================ -->
+  <header>
+    <nav id="navbar" role="navigation" aria-label="Navegação principal">
+      <a href="#hero" class="nav-logo" aria-label="AUGUSTO TATTO — Início">AUGUSTO <span>TATTOO</span></a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about">Sobre</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#services">Serviços</a></li>
+        <li><a href="#testimonials">Depoimentos</a></li>
+        <li><a href="#footer-contact">Contato</a></li>
+      </ul>
+      <a href="#cta-final" class="btn-cta nav-cta" aria-label="Agende sua sessão de tatuagem">Agende sua Sessão</a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" role="dialog" aria-label="Menu de navegação" aria-modal="true">
+    <ul class="mobile-menu-links" role="list">
+      <li><a href="#about" class="mobile-link">Sobre</a></li>
+      <li><a href="#portfolio" class="mobile-link">Portfólio</a></li>
+      <li><a href="#services" class="mobile-link">Serviços</a></li>
+      <li><a href="#testimonials" class="mobile-link">Depoimentos</a></li>
+      <li><a href="#footer-contact" class="mobile-link">Contato</a></li>
+    </ul>
+  </div>
+
+  <!-- ================================================================
+     HERO
+     ================================================================ -->
+  <main id="main-content">
+    <section id="hero" aria-label="Hero — INK Shadow Studio">
+      <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
+      <div class="hero-particles" aria-hidden="true" id="hero-particles"></div>
+
+      <div class="hero-content" id="hero-content">
+        <span class="hero-ink" aria-hidden="true">INK</span>
+        <span class="hero-shadow" aria-hidden="true">Shadow</span>
+        <span class="hero-studio" aria-hidden="true">Studio</span>
+        <h1 class="sr-only">INK Shadow Studio</h1>
+        <p class="hero-sub">Onde cada traço vira uma obra de arte na sua pele.</p>
+        <div class="hero-btns">
+          <div class="magnetic">
+            <a href="#portfolio" class="btn-outline magnetic-inner">Ver Portfólio</a>
+          </div>
+          <div class="magnetic">
+            <a href="#cta-final" class="btn-gold magnetic-inner">Agendar Sessão</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ================================================================
+     ABOUT
+     ================================================================ -->
+    <section id="about" aria-label="Sobre o estúdio">
+      <div class="about-image-wrap reveal">
+        <div class="about-image-inner">
+          <img src="image/image.png" alt="Estúdio de tatuagem — ambiente e trabalho do artista" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="about-text">
+        <p class="section-tag reveal">Sobre o Estúdio</p>
+        <h2 class="section-title reveal reveal-delay-1">Cada traço conta uma <em>história</em></h2>
+        <p class="section-subtitle reveal reveal-delay-2">Fundado por artistas que tratam a pele como tela e a agulha
+          como pincel, o INK Shadow nasceu da obsessão por técnica e da crença de que toda tatuagem deve ser única.</p>
+        <p class="section-subtitle reveal reveal-delay-3" style="margin-top:1rem;">Trabalhamos com poucos clientes por
+          dia — não porque não queremos mais, mas porque cada sessão merece atenção total. Sua pele merece mais que o
+          comum.</p>
+        <p class="section-subtitle reveal reveal-delay-4" style="margin-top:1rem;">Do blackwork ao fine line, do
+          realismo ao geométrico: cada estilo tem seu próprio universo técnico, e nós habitamos todos eles com a mesma
+          dedicação.</p>
+
+        <div class="about-metrics reveal reveal-delay-5">
+          <div class="metric-item">
+            <span class="metric-number counter" data-target="5" data-suffix="+">0</span>
+            <span class="metric-label">Anos de experiência</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number counter" data-target="500" data-suffix="+">0</span>
+            <span class="metric-label">Tatuagens realizadas</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-number counter" data-target="98" data-suffix="%">0</span>
+            <span class="metric-label">Satisfação</span>
+          </div>
+        </div>
+
+        <button class="btn-video-open reveal" id="btn-open-video" aria-label="Assistir vídeo do fundador">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+          Assistir Vídeo
+        </button>
+
+        <div class="founder-socials reveal">
+          <span class="founder-socials-label">Conecte-se com Marcus</span>
+          <div class="founder-socials-links">
+            <a href="https://wa.me/5511968931884" class="founder-social-btn founder-social-wa" target="_blank"
+              rel="noopener noreferrer" aria-label="WhatsApp de Marcus Dert">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+            <a href="https://www.instagram.com/augustotattoo_/" class="founder-social-btn founder-social-ig"
+              target="_blank" rel="noopener noreferrer" aria-label="Instagram de Marcus Dert">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-linecap="round" stroke-width="2.5" />
+              </svg>
+              <span>@augustotattoo_</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ================================================================
+     MARQUEE
+     ================================================================ -->
+    <section id="marquee-section" aria-label="Estilos do estúdio" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track">
+        <span class="marquee-text">BLACKWORK&nbsp;•&nbsp;REALISMO&nbsp;•&nbsp;FINE
+          LINE&nbsp;•&nbsp;DOTWORK&nbsp;•&nbsp;GEOMÉTRICO&nbsp;•&nbsp;COVER UP&nbsp;•&nbsp;AQUARELA&nbsp;•&nbsp;</span>
+        <span class="marquee-text" aria-hidden="true">BLACKWORK&nbsp;•&nbsp;REALISMO&nbsp;•&nbsp;FINE
+          LINE&nbsp;•&nbsp;DOTWORK&nbsp;•&nbsp;GEOMÉTRICO&nbsp;•&nbsp;COVER UP&nbsp;•&nbsp;AQUARELA&nbsp;•&nbsp;</span>
+      </div>
+    </section>
+
+    <!-- ================================================================
+     PORTFOLIO
+     ================================================================ -->
+    <section id="portfolio" aria-label="Portfólio de trabalhos">
+      <div class="portfolio-header">
+        <div>
+          <p class="section-tag reveal">Portfólio</p>
+          <h2 class="section-title reveal reveal-delay-1">Trabalhos <em>Recentes</em></h2>
+        </div>
+        <div class="portfolio-filters reveal reveal-delay-2" role="group" aria-label="Filtros de estilo">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+          <button class="filter-btn" data-filter="realismo">Realismo</button>
+          <button class="filter-btn" data-filter="geometrico">Geométrico</button>
+          <button class="filter-btn" data-filter="fineline">Fine Line</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid" role="list" aria-label="Trabalhos do portfólio"></div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ================================================================
+     QUOTE
+     ================================================================ -->
+    <section id="quote" aria-label="Filosofia do fundador">
+      <div class="quote-inner">
+        <div class="reveal">
+          <span class="quote-mark" aria-hidden="true">"</span>
+          <blockquote class="quote-text">
+            Tatuagem é tradição e inovação. Cada linha é uma decisão irreversível — e é exatamente isso que me fascina.
+          </blockquote>
+          <div class="quote-author" aria-label="Marcus Dert, Fundador">
+            <div class="quote-author-line" aria-hidden="true"></div>
+            <span class="quote-author-name">Marcus Dert — Fundador</span>
+          </div>
+        </div>
+        <div class="quote-photo reveal reveal-delay-2" aria-label="Foto do fundador Marcus Dert">
+          <img src="image/image.png" alt="Ay Dert — Fundador do INK Shadow Studio" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+     SERVICES
+     ================================================================ -->
+    <section id="services" aria-label="Serviços do estúdio">
+      <div class="services-header">
+        <div>
+          <p class="section-tag reveal">Serviços</p>
+          <h2 class="section-title reveal reveal-delay-1">Serviços <em>Realizados</em></h2>
+        </div>
+        <p class="section-subtitle reveal reveal-delay-2">Oito estilos dominados, um comprometimento: transformar sua
+          ideia em arte permanente com técnica, cuidado e atenção absoluta.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal" aria-label="Serviço: Blackwork Custom">
+          <div class="service-category-label">Custom</div>
+          <div class="service-img">
+            <img src="image/snapinsta.com.br-69fe9dce0b6c1.jpg" alt="Exemplo de tatuagem Blackwork Custom"
+              loading="lazy" />
+          </div>
+          <div class="service-body">
+            <div class="service-title-row">
+              <h3 class="service-name">Blackwork Custom</h3>
+              <span class="service-price-badge">Consulte</span>
+            </div>
+            <p class="service-desc">Composições exclusivas em preto absoluto. Traços limpos, preenchimentos sólidos e a
+              força que só o preto entrega.</p>
+            <div class="service-tags">
+              <span class="service-tag">Preto Sólido</span>
+              <span class="service-tag">Exclusivo</span>
+            </div>
+            <a href="https://wa.me/5511968931884?text=Oi%21+Gostaria+de+solicitar+um+or%C3%A7amento+para+o+servi%C3%A7o+de+Blackwork+Custom."
+              class="service-btn-full" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              Agendar Sessão
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card reveal reveal-delay-1" aria-label="Serviço: Dotwork e Geométrico">
+          <div class="service-category-label">Técnico</div>
+          <div class="service-img">
+            <img src="image/snapinsta.com.br-69fe9d81ad3d8.jpg" alt="Exemplo de tatuagem Dotwork e Geométrico"
+              loading="lazy" />
+          </div>
+          <div class="service-body">
+            <div class="service-title-row">
+              <h3 class="service-name">Dotwork & Geométrico</h3>
+              <span class="service-price-badge">Consulte</span>
+            </div>
+            <p class="service-desc">Mil pontos constroem um universo. Padrões precisos, mandalas e formas sagradas
+              executadas com paciência cirúrgica.</p>
+            <div class="service-tags">
+              <span class="service-tag">Pontos</span>
+              <span class="service-tag">Mandala</span>
+            </div>
+            <a href="https://wa.me/5511968931884?text=Oi%21+Gostaria+de+solicitar+um+or%C3%A7amento+para+o+servi%C3%A7o+de+Dotwork+e+Geom%C3%A9trico."
+              class="service-btn-full" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              Agendar Sessão
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card reveal reveal-delay-2" aria-label="Serviço: Fine Line">
+          <div class="service-category-label">Delicado</div>
+          <div class="service-img">
+            <img src="image/snapinsta.com.br-69fe9d837b863.jpg" alt="Exemplo de tatuagem Fine Line" loading="lazy" />
+          </div>
+          <div class="service-body">
+            <div class="service-title-row">
+              <h3 class="service-name">Fine Line</h3>
+              <span class="service-price-badge">Consulte</span>
+            </div>
+            <p class="service-desc">Traços finíssimos que desafiam os limites da agulha. Botanicals, retratos
+              minimalistas e a elegância do menos.</p>
+            <div class="service-tags">
+              <span class="service-tag">Minimalista</span>
+              <span class="service-tag">Botânico</span>
+            </div>
+            <a href="https://wa.me/5511968931884?text=Oi%21+Gostaria+de+solicitar+um+or%C3%A7amento+para+o+servi%C3%A7o+de+Fine+Line."
+              class="service-btn-full" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              Agendar Sessão
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card reveal reveal-delay-3" aria-label="Serviço: Cover Up">
+          <div class="service-category-label">Restauração</div>
+          <div class="service-img">
+            <img src="image/snapinsta.com.br-69fe9d3a491f7.jpg" alt="Exemplo de tatuagem Cover Up" loading="lazy" />
+          </div>
+          <div class="service-body">
+            <div class="service-title-row">
+              <h3 class="service-name">Cover Up</h3>
+              <span class="service-price-badge">Consulte</span>
+            </div>
+            <p class="service-desc">Segundas chances existem. Transformamos tatuagens antigas em novas obras com
+              técnica, estudo e honestidade criativa.</p>
+            <div class="service-tags">
+              <span class="service-tag">Transformação</span>
+              <span class="service-tag">Arte</span>
+            </div>
+            <a href="https://wa.me/5511968931884?text=Oi%21+Gostaria+de+solicitar+um+or%C3%A7amento+para+o+servi%C3%A7o+de+Cover+Up."
+              class="service-btn-full" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              Agendar Sessão
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ================================================================
+     PROCESS
+     ================================================================ -->
+    <section id="process" aria-label="Processo de tatuagem">
+      <div class="process-inner">
+        <div class="process-title-wrap">
+          <p class="section-tag reveal">Por dentro do processo</p>
+          <h2 class="section-title reveal reveal-delay-1">O <em>Processo</em></h2>
+          <p class="section-subtitle reveal reveal-delay-2">Uma jornada completa que transforma ideia em tatuagem com
+            técnica, presença e cuidado personalizado.</p>
+        </div>
+
+        <div class="process-steps" role="list">
+          <div class="process-line" id="process-line" aria-hidden="true"></div>
+
+          <div class="process-step reveal" role="listitem" aria-label="Etapa 1: Consulta">
+            <div class="process-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M8 8h24a2 2 0 012 2v13a2 2 0 01-2 2H14l-8 5V10a2 2 0 012-2z" />
+                <path d="M14 17h12M14 22h7" opacity=".6" />
+              </svg>
+            </div>
+            <span class="process-number" aria-hidden="true">01</span>
+            <h3 class="process-name">Consulta</h3>
+            <p class="process-desc">Vamos além da referência: entendemos seu corpo, sua ideia e o impacto que a tatuagem
+              deve gerar.</p>
+          </div>
+          <div class="process-step reveal reveal-delay-1" role="listitem" aria-label="Etapa 2: Design">
+            <div class="process-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M28 6l6 6L12 34l-8 2 2-8L28 6z" />
+                <path d="M24 10l6 6" opacity=".6" />
+              </svg>
+            </div>
+            <span class="process-number" aria-hidden="true">02</span>
+            <h3 class="process-name">Design</h3>
+            <p class="process-desc">Criamos um desenho exclusivo e pensado para o seu corpo, estilo e narrativa pessoal.
+            </p>
+          </div>
+          <div class="process-step reveal reveal-delay-2" role="listitem" aria-label="Etapa 3: Sessão">
+            <div class="process-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M20 5l8 10H12L20 5z" />
+                <path d="M12 15l8 20 8-20H12z" />
+                <path d="M20 15v12" opacity=".5" />
+              </svg>
+            </div>
+            <span class="process-number" aria-hidden="true">03</span>
+            <h3 class="process-name">Sessão</h3>
+            <p class="process-desc">Cada traço é aplicado com ritmo, foco e conforto — para que a experiência seja tão
+              certeira quanto o resultado.</p>
+          </div>
+          <div class="process-step reveal reveal-delay-3" role="listitem" aria-label="Etapa 4: Cicatrização">
+            <div class="process-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M20 34S6 24 6 14a8 8 0 0114-5.3A8 8 0 0134 14C34 24 20 34 20 34z" />
+                <path d="M14 18l4 4 8-8" opacity=".6" />
+              </svg>
+            </div>
+            <span class="process-number" aria-hidden="true">04</span>
+            <h3 class="process-name">Cicatrização</h3>
+            <p class="process-desc">Acompanhamos sua cura com orientação e suporte dedicado, do retoque inicial ao
+              acabamento perfeito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+     METRICS
+     ================================================================ -->
+    <section id="metrics" aria-label="Números do estúdio">
+      <div class="metrics-header">
+        <p class="section-tag reveal">Resultados Reais</p>
+        <h2 class="section-title reveal reveal-delay-1">Números que comprovam nosso padrão</h2>
+      </div>
+      <div class="metrics-grid">
+
+        <div class="metric-card reveal" role="figure" aria-label="500 tatuagens entregues">
+          <div class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 2c0 0-6 5.5-6 10a6 6 0 0012 0c0-4.5-6-10-6-10z" />
+              <path d="M12 12v4M10 15h4" opacity=".5" />
+            </svg>
+          </div>
+          <span class="big-number counter" data-target="500" data-suffix="+">0</span>
+          <span class="big-label">Tatuagens entregues</span>
+          <p class="metric-note">Peças criadas com técnica e personalidade para cada corpo.</p>
+          <div class="metric-bar" aria-hidden="true">
+            <div class="metric-bar-fill"></div>
+          </div>
+        </div>
+
+        <div class="metric-card reveal reveal-delay-1" role="figure" aria-label="5 anos criando arte">
+          <div class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14.5" />
+            </svg>
+          </div>
+          <span class="big-number counter" data-target="5" data-suffix="">0</span>
+          <span class="big-label">Anos criando arte</span>
+          <p class="metric-note">Experiência que garante acabamento elevado e atendimento atento.</p>
+          <div class="metric-bar" aria-hidden="true">
+            <div class="metric-bar-fill"></div>
+          </div>
+        </div>
+
+        <div class="metric-card reveal reveal-delay-2" role="figure" aria-label="8 estilos dominados">
+          <div class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 3l9 4.5-9 4.5-9-4.5z" />
+              <path d="M3 12l9 4.5 9-4.5" />
+              <path d="M3 17l9 4.5 9-4.5" />
+            </svg>
+          </div>
+          <span class="big-number counter" data-target="8" data-suffix="">0</span>
+          <span class="big-label">Estilos dominados</span>
+          <p class="metric-note">Do blackwork ao fine line, o estúdio navega diferente técnicas com perfeição.</p>
+          <div class="metric-bar" aria-hidden="true">
+            <div class="metric-bar-fill"></div>
+          </div>
+        </div>
+
+        <div class="metric-card reveal reveal-delay-3" role="figure" aria-label="98% de clientes encantados">
+          <div class="metric-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 2l8 3v7c0 5-4 9-8 10-4-1-8-5-8-10V5z" />
+              <polyline points="9 12 11 14 15 10" />
+            </svg>
+          </div>
+          <span class="big-number counter" data-target="98" data-suffix="%">0</span>
+          <span class="big-label">Clientes encantados</span>
+          <p class="metric-note">Satisfação entregue por resultados que excedem expectativa.</p>
+          <div class="metric-bar" aria-hidden="true">
+            <div class="metric-bar-fill"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ================================================================
+     TESTIMONIALS
+     ================================================================ -->
+    <section id="testimonials" aria-label="Depoimentos de clientes">
+      <p class="section-tag reveal">Depoimentos</p>
+      <h2 class="section-title reveal reveal-delay-1">O Que <em>Dizem</em></h2>
+
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card reveal reveal-delay-1" aria-label="Depoimento de Ana Paula">
+          <div class="t-top">
+            <div class="t-stars" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
+            <div class="t-verified" aria-label="Cliente verificada">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+          </div>
+          <span class="t-quote-mark" aria-hidden="true">"</span>
+          <p class="t-text">Fiz minha primeira tatuagem aqui com muito medo. Saí não só sem medo, mas já planejando a
+            próxima. A atenção ao detalhe é surreal — cada traço exatamente onde deveria estar.</p>
+          <div class="t-sep" aria-hidden="true"></div>
+          <div class="t-footer">
+            <div class="t-avatar" aria-hidden="true">AP</div>
+            <div class="t-author">
+              <span class="t-name">Ana Paula M.</span>
+              <span class="t-detail">Fine Line · Cliente verificada</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-2" aria-label="Depoimento de Rafael Costa">
+          <div class="t-top">
+            <div class="t-stars" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
+            <div class="t-verified" aria-label="Cliente verificado">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+          </div>
+          <span class="t-quote-mark" aria-hidden="true">"</span>
+          <p class="t-text">Cover-up do meu ombro que eu odiava há anos. O Marcus pegou algo que eu considerava um erro
+            permanente e transformou em meu trabalho favorito. Arte de verdade.</p>
+          <div class="t-sep" aria-hidden="true"></div>
+          <div class="t-footer">
+            <div class="t-avatar" aria-hidden="true">RC</div>
+            <div class="t-author">
+              <span class="t-name">Rafael Costa</span>
+              <span class="t-detail">Cover Up · Cliente verificado</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-3" aria-label="Depoimento de Juliana Torres">
+          <div class="t-top">
+            <div class="t-stars" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
+            <div class="t-verified" aria-label="Cliente verificada">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+          </div>
+          <span class="t-quote-mark" aria-hidden="true">"</span>
+          <p class="t-text">Blackwork geométrico na costela — todo mundo me disse que ia ser torturante. O ambiente é
+            tão acolhedor e profissional que mal senti o tempo passar. 10/10.</p>
+          <div class="t-sep" aria-hidden="true"></div>
+          <div class="t-footer">
+            <div class="t-avatar" aria-hidden="true">JT</div>
+            <div class="t-author">
+              <span class="t-name">Juliana Torres</span>
+              <span class="t-detail">Blackwork · Cliente verificada</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-4" aria-label="Depoimento de Pedro Henrique">
+          <div class="t-top">
+            <div class="t-stars" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
+            <div class="t-verified" aria-label="Cliente verificado">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+          </div>
+          <span class="t-quote-mark" aria-hidden="true">"</span>
+          <p class="t-text">Já tatuei em três países diferentes. O nível técnico aqui é comparável aos melhores estúdios
+            que conheço. Fine line com precisão que parece impressão — impossível de acreditar que é à mão.</p>
+          <div class="t-sep" aria-hidden="true"></div>
+          <div class="t-footer">
+            <div class="t-avatar" aria-hidden="true">PH</div>
+            <div class="t-author">
+              <span class="t-name">Pedro Henrique L.</span>
+              <span class="t-detail">Fine Line · Cliente verificado</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ================================================================
+     CTA FINAL
+     ================================================================ -->
+    <section id="cta-final" aria-label="Agende sua sessão">
+      <div class="cta-final-inner">
+        <h2 class="cta-final-title reveal">
+          Pronto para
+          <em>sua próxima arte?</em>
+        </h2>
+        <p class="cta-final-sub reveal reveal-delay-1">Transforme sua ideia em realidade. Agende sua sessão agora e dê o
+          primeiro passo para uma tatuagem que vai durar a vida inteira.</p>
+        <div class="magnetic reveal reveal-delay-2">
+          <a href="https://wa.me/5511968931884" class="btn-gold magnetic-inner"
+            style="font-size:.9rem;padding:1.1rem 3rem;border-radius:4rem;" aria-label="Agendar sessão via WhatsApp">
+            AGENDAR MINHA SESSÃO
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- VIDEO INTRO OVERLAY -->
+    <div id="video-intro-overlay" class="video-intro-overlay" aria-hidden="true">
+      <button class="video-intro-close" id="video-intro-close" aria-label="Fechar introdução">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="video-intro-content">
+        <p class="video-intro-eyebrow">Marcus Dert — Fundador</p>
+        <h2 class="video-intro-title">Venha conhecer a<br><em>história da tatuagem</em></h2>
+        <div class="video-intro-progress">
+          <div class="video-intro-progress-bar" id="video-intro-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIDEO MODAL -->
+    <div id="video-modal" class="video-modal" role="dialog" aria-modal="true" aria-label="Vídeo do fundador"
+      aria-hidden="true">
+      <div class="video-modal-backdrop" id="video-modal-backdrop"></div>
+      <div class="video-modal-inner">
+        <button class="video-modal-close" id="video-modal-close" aria-label="Fechar vídeo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="fvideo-wrap" id="fvideo-wrap">
+          <video id="founder-vid" src="image/video-tatuagem.mp4" preload="metadata" playsinline></video>
+          <div class="fvideo-overlay" id="fvideo-overlay">
+            <button class="fvideo-play-btn" id="fvideo-play" aria-label="Reproduzir vídeo do fundador">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+            <div class="fvideo-meta">
+              <span class="fvideo-name">Marcus Dert</span>
+              <span class="fvideo-role">Fundador — INK Shadow Studio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================================================================
+     FOOTER
+     ================================================================ -->
+  <footer id="footer-contact" aria-label="Rodapé">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">INK <span>SHADOW</span></span>
+        <p class="footer-tagline">Estúdio de tatuagem premium. Arte exclusiva, técnica impecável, experiência
+          inesquecível.</p>
+        <div class="footer-socials" aria-label="Redes sociais">
+          <a href="https://www.instagram.com/augustotattoo_/" class="social-icon" target="_blank"
+            rel="noopener noreferrer" aria-label="Instagram do INK Shadow Studio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="WhatsApp do INK Shadow Studio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav aria-label="Links do menu no rodapé">
+        <p class="footer-col-title">Menu</p>
+        <ul class="footer-links" role="list">
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#testimonials">Depoimentos</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <p class="footer-col-title">Estilos</p>
+        <ul class="footer-links" role="list">
+          <li><a href="#services">Blackwork</a></li>
+          <li><a href="#services">Fine Line</a></li>
+          <li><a href="#services">Dotwork</a></li>
+          <li><a href="#services">Cover Up</a></li>
+          <li><a href="#services">Geométrico</a></li>
+        </ul>
+      </div>
+
+      <address style="font-style:normal;" id="footer-contact-info">
+        <p class="footer-col-title">Contato</p>
+        <ul class="footer-links" role="list">
+          <li><a href="https://wa.me/5511968931884">WhatsApp</a></li>
+          <li><span style="color:var(--grey);font-size:.82rem;">Seg–Sáb: 10h às 20h</span></li>
+          <li><span style="color:var(--grey);font-size:.82rem;">São Paulo, SP</span></li>
+        </ul>
+      </address>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 INK Shadow Studio. Todos os direitos reservados.</p>
+      <p class="footer-craft">Feito com tinta e código.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/5511968931884" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+    aria-label="Fale conosco via WhatsApp">
+    <span class="whatsapp-float-tooltip" aria-hidden="true">Fale conosco</span>
+    <svg class="whatsapp-float-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+    </svg>
+  </a>
+
+  <!-- sr-only utility -->
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</body>
+<script src="js/index.js"></script>
+
+</html>
